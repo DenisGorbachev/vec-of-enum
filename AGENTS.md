@@ -639,6 +639,10 @@ quiet = true
 if_missing = "error"
 env = "exec"
 
+[profiles.prod]
+
+[profiles.test]
+
 [providers]
 keychain = { type = "keychain", service = "vec-of-enum" }
 pass = { type = "password-store", prefix = "vec-of-enum/" }
